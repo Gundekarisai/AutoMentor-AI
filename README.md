@@ -37,11 +37,6 @@ Students can enter any topic and instantly get:
 - A personalized study plan
 - Recommended learning resources
 
-## 📸 Demo
-
-(Add screenshots here if available)
-
----
 
 🔥 Built for Hackathon Project
 
